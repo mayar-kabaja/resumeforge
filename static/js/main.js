@@ -115,7 +115,6 @@ function addExperience() {
             <label>Description</label>
             <textarea name="exp_desc_${state.experienceCount}" rows="3" placeholder="Describe your responsibilities and achievements..."></textarea>
             <button type="button" class="ai-enhance-btn" onclick="enhanceBullet(this)">
-                <span class="icon">✨</span>
                 <span class="spinner"></span>
                 Improve with AI
             </button>
