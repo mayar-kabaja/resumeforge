@@ -12,7 +12,8 @@ load_dotenv()
 app = Flask(__name__)
 
 # Database setup
-DATABASE = 'cvs.db'
+# On Vercel only /tmp is writable, so the database lives there (it is temporary).
+DATABASE = os.getenv('DATABASE_PATH') or ('/tmp/cvs.db' if os.getenv('VERCEL') else 'cvs.db')
 
 def get_db():
     """Get database connection"""
